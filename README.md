@@ -93,7 +93,7 @@ Building modern web applications, exploring intelligent technologies, and turnin
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=meershah10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" alt="GitHub Trophies"/>
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=meershah10&theme=tokyonight&no-frame=true&margin-w=8&column=4)
 
 </div>
 
@@ -101,7 +101,7 @@ Building modern web applications, exploring intelligent technologies, and turnin
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=meershah10&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=meershah10&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true)
 
 </div>
 
@@ -109,7 +109,11 @@ Building modern web applications, exploring intelligent technologies, and turnin
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/meershah10/meershah10/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meershah10/meershah10/output/github-contribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meershah10/meershah10/output/github-contribution-grid-snake.svg">
+<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/meershah10/meershah10/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
 
 </div>
 
