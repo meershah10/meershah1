@@ -50,7 +50,7 @@ Building modern web applications, exploring intelligent technologies, and turnin
 ⚙️ Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,dotnet,php,firebase" alt="Backend Technologies"/>
+<img src="https://skillicons.dev/icons?i=nodejs,dotnet,firebase" alt="Backend Technologies"/>
 </p>
 
 📱 Mobile Development
@@ -75,7 +75,7 @@ Building modern web applications, exploring intelligent technologies, and turnin
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=meershah10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=meershah10&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meershah10&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
 
@@ -93,7 +93,7 @@ Building modern web applications, exploring intelligent technologies, and turnin
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=meershah10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=meershah10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" alt="GitHub Trophies"/>
 
 </div>
 
@@ -101,7 +101,7 @@ Building modern web applications, exploring intelligent technologies, and turnin
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=meershah10&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=meershah10&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
 
@@ -109,7 +109,7 @@ Building modern web applications, exploring intelligent technologies, and turnin
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/meershah10/meershah10/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
+<img src="https://raw.githubusercontent.com/meershah10/meershah10/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
 
 </div>
 
